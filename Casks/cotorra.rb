@@ -1,6 +1,6 @@
 cask "cotorra" do
-  version "0.1.8"
-  sha256 "98c165f7184e6c6e96227107065d037f2684f2acc8f7031d4b0593b4f23f1a6e"
+  version "0.1.9"
+  sha256 "2e0dbdca644f5929386586593b8cb6eae2ef5d3f74bb58b09349da840460192b"
 
   url "https://github.com/realed11/cotorra/releases/download/v#{version}/Cotorra_#{version}_aarch64.dmg"
   name "Cotorra"
